@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:2c5364&text=Paras%20Dhiman&fontColor=ffffff&fontSize=60&fontAlignY=36&desc=Backend%20%7C%20DevOps%20%7C%20Agentic%20AI%20%7C%20Automation&descAlignY=58&descSize=20&animation=fadeIn" alt="Paras Dhiman banner" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Jack+of+all%2C+master+of+one.;I+love+working+behind+the+scenes.;Building+backends+that+just+work.;Learning+DevOps%2C+one+deploy+at+a+time." alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Jack+of+all%2C+god+of+none.;I+love+working+behind+the+scenes.;Building+backends+that+just+work.;Learning+DevOps%2C+one+deploy+at+a+time." alt="Typing animation" />
 </a>
 
 <br/>
@@ -15,10 +15,10 @@
 
 <br/><br/>
 
-<a href="https://linkedin.com/in/parasdhiman-211382"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:dhimanparas20@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/dhimanparas20/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:themstservices@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://youtube.com/@madtechmaxx"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-<a href="https://instagram.com/i_._anonymous"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://www.instagram.com/i_._anonymous._/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 
 </div>
 
@@ -62,19 +62,22 @@ class Paras:
 <div align="center">
 
 **Languages**<br/>
-<img src="https://skillicons.dev/icons?i=py,js,c,cpp,java,bash,html,css&perline=8" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=py,js,c,cpp,java,rust,go,php,bash,html,css&perline=11" alt="Languages"/>
 
 **Backend and APIs**<br/>
-<img src="https://skillicons.dev/icons?i=fastapi,django,flask,express,nodejs,php,jwt&perline=8" alt="Backend"/>
+<img src="https://skillicons.dev/icons?i=fastapi,django,flask,express,nodejs,jwt&perline=8" alt="Backend"/>
 
 **Agentic AI and automation**<br/>
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"/>
 <img src="https://img.shields.io/badge/RAGAS-6E40C9?style=for-the-badge" alt="RAGAS"/>
 <img src="https://img.shields.io/badge/AI_Agents-0f2027?style=for-the-badge" alt="AI Agents"/>
 <img src="https://img.shields.io/badge/MCP_Servers-203a43?style=for-the-badge" alt="MCP Servers"/>
 <img src="https://img.shields.io/badge/Web_Scraping-2c5364?style=for-the-badge&logo=selenium&logoColor=white" alt="Web Scraping"/>
 <img src="https://img.shields.io/badge/Telegram_Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bots"/>
 <img src="https://img.shields.io/badge/AI_Chatbots-FF6C37?style=for-the-badge" alt="AI Chatbots"/>
+<img src="https://img.shields.io/badge/Room_Automation-0f2027?style=for-the-badge&logo=homeassistant&logoColor=white" alt="Room Automation"/>
+<img src="https://img.shields.io/badge/IoT_Automation-2c5364?style=for-the-badge&logo=arduino&logoColor=white" alt="IoT Automation"/>
 
 **Async, queues and realtime**<br/>
 <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" alt="Celery"/>
@@ -86,6 +89,10 @@ class Paras:
 
 **Databases and messaging**<br/>
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,mariadb,kafka,rabbitmq&perline=8" alt="Data"/>
+<br/>
+<img src="https://img.shields.io/badge/Chroma-FF6446?style=for-the-badge" alt="Chroma"/>
+<img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white" alt="Pinecone"/>
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant"/>
 
 **DevOps and cloud**<br/>
 <img src="https://skillicons.dev/icons?i=docker,podman,nginx,jenkins,githubactions,linux,aws,azure,gcp,cloudflare&perline=10" alt="DevOps"/>
@@ -105,18 +112,22 @@ class Paras:
 
 ## 🚀 Featured projects
 
-50+ projects built. Here are some highlights (links open a repo search, swap in exact repo URLs when you can):
+50+ projects built. Highlights, with live demos where they exist:
 
-| Project | What it does | Area |
-|---|---|---|
-| [**Titan Brain**](https://github.com/dhimanparas20?tab=repositories&q=titan) | Agentic AI real-estate property recommender | `Agentic AI` |
-| [**DB-MCP Server**](https://github.com/dhimanparas20?tab=repositories&q=mcp) | MCP server that lets an LLM operate on a SQLite3 database | `MCP` `LLM` |
-| [**Mailizer**](https://github.com/dhimanparas20?tab=repositories&q=mailizer) | Full email sending and scheduling system with WebSockets | `Backend` `Realtime` |
-| [**Room Automation System**](https://github.com/dhimanparas20?tab=repositories&q=room) | IoT room automation across software and electronics | `IoT` `MQTT` |
-| [**HRTC Live Location Tracking**](https://github.com/dhimanparas20?tab=repositories&q=hrtc) | Live location of HRTC buses at any moment | `Realtime` |
-| [**Server Setup Scripts**](https://github.com/dhimanparas20?tab=repositories&q=server) | Make any server Docker and CI/CD ready | `DevOps` |
-| [**NO IP Alternative**](https://github.com/dhimanparas20?tab=repositories&q=ip) | DDNS with automatic IP updating | `DevOps` `Networking` |
-| [**File Mirror Telegram Bot**](https://github.com/dhimanparas20?tab=repositories&q=mirror) | Mirrors links to a Google Drive index link | `Bots` |
+| Project | What it does | Stack | Live |
+|---|---|---|---|
+| [**Titan Brain**](https://propcort.in/) | Agentic AI real-estate property recommender | `Agentic AI` `LLM` | [propcort.in](https://propcort.in/) |
+| [**MST Bin**](https://github.com/dhimanparas20/MST-Bin_pastebin) | Pastebin with auto-expiring pastes, syntax highlighting, multi-file pastes, password and view-once options, encryption at rest and an admin dashboard | `Flask` `MongoDB` `Docker` | [mstbin.vercel.app](https://mstbin.vercel.app/) |
+| [**mst-ytdl**](https://github.com/dhimanparas20/mst-ytdl) | Self-hosted YouTube and YouTube Music downloader with live progress, pause and resume, a built-in player and a public server mode | `FastAPI` `Huey` `Redis` `yt-dlp` | [ytdl.titanscortex.com](https://ytdl.titanscortex.com/) |
+| [**Insta-Recovery**](https://github.com/dhimanparas20/Insta-Recovery) | Local-first toolkit that rebuilds a lost Instagram account from your own data export | `Python` `Playwright` | |
+| [**WMS (Whats-My-Shit)**](https://github.com/dhimanparas20/Whats-My-Shit) | Self-hosted WhatsApp messaging service for OTP and transactional messages, with retries, quotas and OTP flow (early development) | `FastAPI` `Huey` `Redis` `Docker` | |
+| [**Instant Server Setup**](https://github.com/dhimanparas20/Instant-Server-Setup) | Make any server Docker and CI/CD ready | `DevOps` `Bash` | |
+| [**Mailizer**](https://github.com/dhimanparas20/mailizer) | Email sending and scheduling system with WebSockets | `Backend` `Realtime` | |
+| [**HRTC Bus Live Tracker**](https://github.com/dhimanparas20/HRTC_Bus_Live_Location_Tracker) | Live location of HRTC buses at any moment | `Realtime` | |
+| [**Dynamic DNS Updater**](https://github.com/dhimanparas20/dynamic_dns_updater) | No-IP alternative with automatic IP updating | `DevOps` `Networking` | |
+| [**Mirror Bot (Telegram)**](https://github.com/dhimanparas20/Mirror-Bot-Telegram) | Mirrors links to a Google Drive index link | `Bots` | |
+| **DB-MCP Server** | MCP server that lets an LLM operate on a SQLite3 database | `MCP` `LLM` | |
+| **Room Automation System** | IoT room automation across software and electronics | `IoT` `MQTT` | |
 
 <details>
 <summary><b>More projects</b></summary>
@@ -125,7 +136,6 @@ class Paras:
 - **Mongo Admin Panel**: GUI CRUD for MongoDB
 - **Jellyfin Seer Server**: home streaming solution
 - **Lost N Found**: connects the finder of an item with its owner
-- **MST Bin**: pastebin service
 - **Advance URL Shortener**: URL shortener with extras
 - **University Result Finder**: better HPTU result finder and compiler
 - **Fake Mail Gen Bot**: disposable mail generator for email verification
@@ -170,17 +180,9 @@ class Paras:
 
 <br/>
 
-## 🏆 Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=dhimanparas20&theme=onedark&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Trophies"/>
-</div>
-
-<br/>
-
 ## 🤝 Let's work together
 
-I'm open to backend collaborations and side projects. If you have an idea involving APIs, automation, servers or self-hosted tooling, [drop me an email](mailto:dhimanparas20@gmail.com) or message me on [LinkedIn](https://linkedin.com/in/parasdhiman-211382).
+I'm open to backend collaborations and side projects. If you have an idea involving APIs, automation, servers or self-hosted tooling, [drop me an email](mailto:themstservices@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/dhimanparas20/).
 
 <div align="center">
 
