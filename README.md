@@ -1,36 +1,193 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Paras Dhiman
-====================================================================================================================================
+<!-- Header -->
+<div align="center">
 
-Backend / DevOps. Engineer
------------------
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:2c5364&text=Paras%20Dhiman&fontColor=ffffff&fontSize=60&fontAlignY=36&desc=Backend%20%7C%20DevOps%20%7C%20Agentic%20AI%20%7C%20Automation&descAlignY=58&descSize=20&animation=fadeIn" alt="Paras Dhiman banner" width="100%"/>
 
-They call me 'Jack of all, master of One' . Passionate about technology and how the servers work. I love to work behind the scene to make incredible.
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Jack+of+all%2C+master+of+one.;I+love+working+behind+the+scenes.;Building+backends+that+just+work.;Learning+DevOps%2C+one+deploy+at+a+time." alt="Typing animation" />
+</a>
 
-# 💫 About Me:
-🌍  I'm based in Shimla, Himachal Pradesh, India.<br>🖥️  See my [Portfolio](https://dhimanparas20.github.io/) (Depreciatd) <br>✉️  You can contact me at dhimanparas20@gmail.com<br>🔭 I’m currently working at [Premagic](https://premagic.com/) .<br>🧠  I'm learning DevOps. <br>👯 I’m looking to collaborate on any back-end Development Project.<br>🤝 I’m looking for help with some **awesome projects**.<br>💬 Ask me about Back-end Development.<br>⚡ I love Swimming, Driving, Trekking, Playing Football & Table Tennis, Watching Anime and listening to music. 
+<br/>
 
+<img src="https://komarev.com/ghpvc/?username=dhimanparas20&label=Profile%20views&color=2c5364&style=flat-square" alt="Profile views"/>
+<img src="https://img.shields.io/badge/Based%20in-Shimla%2C%20India-0f2027?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/>
+<img src="https://img.shields.io/badge/Working%20at-Premagic-203a43?style=flat-square" alt="Premagic"/>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/i_._anonymous) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/parasdhiman-211382) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@madtechmaxx) 
+<br/><br/>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Linode](https://img.shields.io/badge/linode-00A95C?style=for-the-badge&logo=linode&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Insomnia](https://img.shields.io/badge/Insomnia-black?style=for-the-badge&logo=insomnia&logoColor=5849BE) ![Jinja](https://img.shields.io/badge/jinja-white.svg?style=for-the-badge&logo=jinja&logoColor=black) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![PODMAN](https://img.shields.io/badge/podman-892CA0.svg?style=for-the-badge&logo=podman&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Mosquitto](https://img.shields.io/badge/mosquitto-%233C5280.svg?style=for-the-badge&logo=eclipsemosquitto&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
+<a href="https://linkedin.com/in/parasdhiman-211382"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:dhimanparas20@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://youtube.com/@madtechmaxx"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+<a href="https://instagram.com/i_._anonymous"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://ifttt.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/ifttt/ifttt-ar21.svg" alt="ifttt" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+</div>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=dhimanparas20&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=dhimanparas20&theme=tokyonight&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=dhimanparas20&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+<br/>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=dhimanparas20&theme=darkhub&no-frame=true&no-bg=true&margin-w=4)
+## 👋 About me
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=dhimanparas20&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+> *"A developer by passion, not by constraints."* Self-taught in Python, Linux, Docker, CI/CD and cloud. I build automation-first infrastructure and agentic AI systems that scale cleanly, ship faster and stay reliable.
 
----
-[![](https://visitcount.itsvg.in/api?id=dhimanparas20&icon=8&color=0)](https://visitcount.itsvg.in)
+```python
+class Paras:
+    role        = "Product Engineer (Backend) @ Premagic"
+    experience  = "2 years across product, AI and cloud teams"
+    education   = "B.Tech, Computer Science Engineering (HPTU, 2021 to 2025)"
+    location    = "Shimla, Himachal Pradesh, India 🏔️"
+    expertise   = ["Backend development", "AI agents and automation", "DevOps and CI/CD", "Scalable software"]
+    stack       = ["Python", "FastAPI", "Django REST", "Flask", "Docker", "Nginx", "Redis", "AWS", "LangChain"]
+    building    = ["Agentic AI systems", "MCP servers", "Self-hosted infra", "IoT and home automation"]
+    learning    = ["Advanced DevOps", "Agent evaluation (RAGAS)", "System design"]
+    projects    = "50+ and counting"
+    open_to     = ["Backend collaborations", "AI agent and automation projects"]
+    off_duty    = ["Cycling", "Trekking", "Swimming", "Driving", "Football", "Table tennis", "Anime", "Music"]
 
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/luffymst) 
+    def ask_me_about(self):
+        return "Backend APIs, AI agents, servers, automation and how things run in production"
+```
+
+### 💼 Experience
+
+| Role | Where | When | What I did |
+|---|---|---|---|
+| **Product Engineer L1 (Backend)** | Premagic | May 2025 to now | Building features, fixing bugs and contributing to the product |
+| **Python Backend Developer** | XNeuronz AI, Bengaluru | Jan 2025 to May 2025 | Django REST backend for a research app, web scraping scripts and microservices, CI/CD pipelines |
+| **Python and AWS Intern** | Incubate Technology Lab, Gurugram | Aug 2024 to Apr 2025 | Stocks monitoring software, AI agents with LangChain and RAGAS, microservices on AWS Lambda and GitHub Actions, a multi-feature chat app |
+| **Backend Intern** | SaralTech, Haryana | Mar 2024 to Aug 2024 | Backend for an e-learning app and CI/CD for its services |
+
+<br/>
+
+## 🛠️ Tech stack
+
+<div align="center">
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=py,js,c,cpp,java,bash,html,css&perline=8" alt="Languages"/>
+
+**Backend and APIs**<br/>
+<img src="https://skillicons.dev/icons?i=fastapi,django,flask,express,nodejs,php,jwt&perline=8" alt="Backend"/>
+
+**Agentic AI and automation**<br/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/RAGAS-6E40C9?style=for-the-badge" alt="RAGAS"/>
+<img src="https://img.shields.io/badge/AI_Agents-0f2027?style=for-the-badge" alt="AI Agents"/>
+<img src="https://img.shields.io/badge/MCP_Servers-203a43?style=for-the-badge" alt="MCP Servers"/>
+<img src="https://img.shields.io/badge/Web_Scraping-2c5364?style=for-the-badge&logo=selenium&logoColor=white" alt="Web Scraping"/>
+<img src="https://img.shields.io/badge/Telegram_Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Bots"/>
+<img src="https://img.shields.io/badge/AI_Chatbots-FF6C37?style=for-the-badge" alt="AI Chatbots"/>
+
+**Async, queues and realtime**<br/>
+<img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" alt="Celery"/>
+<img src="https://img.shields.io/badge/Huey-5849BE?style=for-the-badge" alt="Huey"/>
+<img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="WebSockets"/>
+<img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT"/>
+<img src="https://img.shields.io/badge/Asyncio-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Asyncio"/>
+<img src="https://img.shields.io/badge/Multithreading_%26_Multiprocessing-203a43?style=for-the-badge" alt="Concurrency"/>
+
+**Databases and messaging**<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,mariadb,kafka,rabbitmq&perline=8" alt="Data"/>
+
+**DevOps and cloud**<br/>
+<img src="https://skillicons.dev/icons?i=docker,podman,nginx,jenkins,githubactions,linux,aws,azure,gcp,cloudflare&perline=10" alt="DevOps"/>
+<br/>
+<img src="https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white" alt="Caddy"/>
+<img src="https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white" alt="AWS Lambda"/>
+<img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Compose"/>
+<img src="https://img.shields.io/badge/Cloudflare_Tunnels-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare Tunnels"/>
+<img src="https://img.shields.io/badge/CI%2FCD_Pipelines-203a43?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD"/>
+
+**IoT, tools and hardware**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,postman,insomnia,vercel,heroku,raspberrypi,arduino&perline=8" alt="Tools"/>
+
+</div>
+
+<br/>
+
+## 🚀 Featured projects
+
+50+ projects built. Here are some highlights (links open a repo search, swap in exact repo URLs when you can):
+
+| Project | What it does | Area |
+|---|---|---|
+| [**Titan Brain**](https://github.com/dhimanparas20?tab=repositories&q=titan) | Agentic AI real-estate property recommender | `Agentic AI` |
+| [**DB-MCP Server**](https://github.com/dhimanparas20?tab=repositories&q=mcp) | MCP server that lets an LLM operate on a SQLite3 database | `MCP` `LLM` |
+| [**Mailizer**](https://github.com/dhimanparas20?tab=repositories&q=mailizer) | Full email sending and scheduling system with WebSockets | `Backend` `Realtime` |
+| [**Room Automation System**](https://github.com/dhimanparas20?tab=repositories&q=room) | IoT room automation across software and electronics | `IoT` `MQTT` |
+| [**HRTC Live Location Tracking**](https://github.com/dhimanparas20?tab=repositories&q=hrtc) | Live location of HRTC buses at any moment | `Realtime` |
+| [**Server Setup Scripts**](https://github.com/dhimanparas20?tab=repositories&q=server) | Make any server Docker and CI/CD ready | `DevOps` |
+| [**NO IP Alternative**](https://github.com/dhimanparas20?tab=repositories&q=ip) | DDNS with automatic IP updating | `DevOps` `Networking` |
+| [**File Mirror Telegram Bot**](https://github.com/dhimanparas20?tab=repositories&q=mirror) | Mirrors links to a Google Drive index link | `Bots` |
+
+<details>
+<summary><b>More projects</b></summary>
+
+- **Chatting App**: simple but feature-rich chat
+- **Mongo Admin Panel**: GUI CRUD for MongoDB
+- **Jellyfin Seer Server**: home streaming solution
+- **Lost N Found**: connects the finder of an item with its owner
+- **MST Bin**: pastebin service
+- **Advance URL Shortener**: URL shortener with extras
+- **University Result Finder**: better HPTU result finder and compiler
+- **Fake Mail Gen Bot**: disposable mail generator for email verification
+- Plus mini projects and Arduino projects. [Browse all repositories](https://github.com/dhimanparas20?tab=repositories)
+
+</details>
+
+<br/>
+
+## 📊 GitHub stats
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=dhimanparas20&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=00000000">
+  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=dhimanparas20&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" height="165"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=dhimanparas20&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000">
+  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhimanparas20&layout=compact&hide_border=true" height="165"/>
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=dhimanparas20&theme=tokyonight&hide_border=true&background=00000000">
+  <img alt="Streak" src="https://streak-stats.demolab.com?user=dhimanparas20&hide_border=true" height="165"/>
+</picture>
+
+</div>
+
+<br/>
+
+## 🐍 Contribution snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dhimanparas20/dhimanparas20/output/github-contribution-grid-snake-dark.svg">
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/dhimanparas20/dhimanparas20/output/github-contribution-grid-snake.svg">
+  </picture>
+</div>
+
+<br/>
+
+## 🏆 Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=dhimanparas20&theme=onedark&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Trophies"/>
+</div>
+
+<br/>
+
+## 🤝 Let's work together
+
+I'm open to backend collaborations and side projects. If you have an idea involving APIs, automation, servers or self-hosted tooling, [drop me an email](mailto:dhimanparas20@gmail.com) or message me on [LinkedIn](https://linkedin.com/in/parasdhiman-211382).
+
+<div align="center">
+
+<a href="https://paypal.me/luffymst"><img src="https://img.shields.io/badge/Support%20my%20work-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Support via PayPal"/></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:2c5364,50:203a43,100:0f2027&section=footer" alt="footer" width="100%"/>
+
+</div>
