@@ -126,8 +126,8 @@ class Paras:
 | [**HRTC Bus Live Tracker**](https://github.com/dhimanparas20/HRTC_Bus_Live_Location_Tracker) | Live location of HRTC buses at any moment | `Realtime` | |
 | [**Dynamic DNS Updater**](https://github.com/dhimanparas20/dynamic_dns_updater) | No-IP alternative with automatic IP updating | `DevOps` `Networking` | |
 | [**Mirror Bot (Telegram)**](https://github.com/dhimanparas20/Mirror-Bot-Telegram) | Mirrors links to a Google Drive index link | `Bots` | |
-| **DB-MCP Server** | MCP server that lets an LLM operate on a SQLite3 database | `MCP` `LLM` | |
-| **Room Automation System** | IoT room automation across software and electronics | `IoT` `MQTT` | |
+| [**MCP Hub**](https://github.com/dhimanparas20/MCP-HUB) | Universal AI agent platform that loads and uses any MCP server with popular LLMs, giving your LLM hands to interact with the real world through MCP and LangChain tools | `MCP` `LangChain` `LLM` | |
+| [**Room Automation System**](https://msttech.in/) | IoT room automation across software and electronics | `IoT` `MQTT` | [msttech.in](https://msttech.in/) |
 
 <details>
 <summary><b>More projects</b></summary>
